@@ -30,6 +30,8 @@ For changes in recent versions, please check out [the change log](CHANGELOG.md).
 
 For scripting, use `/SaveTo`, `/SaveDupesTo`, or `/SavePermsTo` followed by an output filename and scan targets. Save modes write a report and exit; `/LoadFrom` reopens a saved scan. See [command-line examples and export formats](https://github.com/windirstat/windirstat/wiki/Command-Line-and-CSV).
 
+This fork includes a [local WinDirStat MCP server](tools/windirstat-mcp/README.md) for background scans and review of virtual disks, AI model files, and other large files.
+
 An incomplete scan retains the items already found and marks affected branches. Save modes return a nonzero exit code when scanning is incomplete, even if a report was written. Cloud physical allocation is unknown and appears blank; use logical size to compare cloud content.
 
 ### Installation
